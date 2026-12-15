@@ -6,7 +6,7 @@ Please refer to [my personal website](https://teafrogsf.github.io).
 
 [![Anurag's GitHub stats](https://github-stats-extended.vercel.app/api?username=teafrogsf)](https://github.com/stats-organization/github-stats-extended)
 
-P.S. My avatar is from [this VOCALOID song](https://www.youtube.com/watch?v=spyJE-qKYu8).
+P.S. I took my avatar myself.
 
 <!--
 **teafrogsf/teafrogsf** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
